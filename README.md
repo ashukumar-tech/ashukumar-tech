@@ -1,70 +1,79 @@
 <div align="center">
 
-# Hi, I'm Ashu Kumar
+# Ashu Kumar
 
-### Software Developer · BCA Student · Cybersecurity Learner
+### Founder & Builder at ARNZO · Software & Product Development · BCA Student
 
-I build practical digital products and web experiences, and I’m growing **ARNZO** as my long-term technology brand.
+Building **ARNZO** — a technology brand focused on software products, digital solutions, and useful technology platforms.
 
-Focused on thoughtful engineering, useful products, and continuous learning.
+**Build. Innovate. Scale.**
 
-[GitHub](https://github.com/ashukumar-tech) · [Portfolio](https://ashu-kumar.pages.dev)
+[ARNZO](https://arnzo.com) · [GitHub](https://github.com/ashukumar-tech) · [Portfolio](https://ashu-kumar.pages.dev)
 
 </div>
 
 ---
 
-## About me
+## About
 
-- 💻 Building websites, web applications, dashboards, and developer tools.
-- 🎓 Studying BCA and strengthening programming, computer science, and mathematics fundamentals.
-- 🔐 Learning cybersecurity and application security.
-- 🧩 Interested in software products, automation, cloud platforms, and AI-assisted workflows.
-- 🛠️ I aim to document what is built accurately and distinguish tested functionality from experimental work.
+I am building **ARNZO**, with a focus on turning ideas into practical digital products and software experiences.
 
-## Current projects
+My work and learning interests include:
 
-| Project | What it is | Status |
+- 🚀 **Product building:** planning, developing, and improving digital products.
+- 💻 **Software development:** web applications, frontend experiences, dashboards, and APIs.
+- ☁️ **Cloud & backend:** Cloudflare, Firebase, Supabase, and deployment workflows.
+- 🤖 **AI & automation:** exploring practical AI-powered tools and workflows.
+- 🔐 **Cybersecurity:** developing foundations in networking, Linux, Python, and application security.
+- 🎓 **Education:** pursuing a BCA and strengthening computer science fundamentals.
+
+I value practical implementation, clear documentation, and honest descriptions of what is shipped, in progress, or experimental.
+
+## ARNZO ecosystem
+
+| Project | Focus | Stage |
 | :--- | :--- | :--- |
-| **ARNZO** | My technology brand for building digital products, software, and web experiences. | Brand and new projects in development |
-| **Keystone Estates** | A Delhi-NCR real estate advisory website and digital platform. | Website published; ongoing project work |
+| **[ARNZO](https://arnzo.com)** | Technology brand and digital product ecosystem | Ongoing |
+| **Typing Hacker Lab** | Typing practice, programming learning, coding challenges, and gamified progress | In development |
+| **[GamesInfo](https://gamesinfo.arnzo.com)** | Gaming news, guides, and informational content | Published |
+| **[ARNZO Dine](https://github.com/ashukumar-tech/arnxo-dine)** | Restaurant software / SaaS project | Development |
 
-- [Keystone Estates website](https://keystone-estates-efm.pages.dev)
+## Selected projects
 
-## Completed projects
+| Project | Description |
+| :--- | :--- |
+| **Keystone Estates** | Website and digital platform for a Delhi-NCR real estate advisory business. |
+| **SGS Fee Portal** | Mobile-friendly school fee-management portal/PWA with role-based workflows. |
+| **Personal Portfolio** | A place to present my profile, skills, and development work. |
 
-| Project | What it is | Highlights |
-| :--- | :--- | :--- |
-| **SGS Fee Portal — Sanskar Gurukulam** | A mobile-friendly school fee-management portal/PWA. | Role-based Admin, Employee, and Parent workflows; fee records, payment tracking, receipts, parent dashboard, due reminders, and reporting foundations. |
-| **Personal Portfolio — Ashu Kumar Pandey** | My personal portfolio website. | Presents my profile, skills, projects, and development work. |
-
+- [Keystone Estates](https://keystone-estates-efm.pages.dev)
 - [SGS Fee Portal repository](https://github.com/ashukumar-tech/sgs-fee-portal)
-- [Personal portfolio website](https://ashu-kumar.pages.dev)
+- [Personal portfolio](https://ashu-kumar.pages.dev)
 
 ## Technical toolkit
 
 | Area | Technologies |
 | :--- | :--- |
-| **Languages** | JavaScript, TypeScript; studying C and Python |
+| **Languages** | JavaScript, TypeScript; learning C and Python |
 | **Frontend** | React, Next.js, Vite, HTML, CSS |
-| **Backend & databases** | Node.js, REST APIs, Supabase, Firebase |
-| **Cloud & tooling** | Cloudflare Pages / Workers, Git, GitHub Actions, VS Code |
-| **Currently learning** | C programming, computer science fundamentals, cybersecurity |
+| **Backend & data** | Node.js, REST APIs, Firebase, Supabase |
+| **Cloud & delivery** | Cloudflare Pages / Workers, Git, GitHub Actions |
+| **Security learning** | Networking, Linux, cybersecurity fundamentals |
 
-This list reflects tools I have used or am learning; it is not a claim of expert-level proficiency in every technology.
+This reflects technologies I have used or am currently learning; it is not a claim of expert-level proficiency in every area.
 
-## Open-source contributions
+## Open source
 
 I contribute documentation, fixes, and technical feedback to [REA — Reverse Engineer Anything](https://github.com/morluto/rea).
 
 - [PR #5065 — Improve macOS process-capture test reliability](https://github.com/morluto/rea/pull/5065)
 - [PR #5067 — Improve Gemini CLI troubleshooting guidance](https://github.com/morluto/rea/pull/5067)
 
-These are submitted contributions. Check each pull request for its current review and merge status.
+These are submitted contributions. Refer to each pull request for its current review and merge status.
 
-## Current focus
+## Current priorities
 
-**Building ARNZO** · **Developing useful web products** · **Strengthening BCA fundamentals** · **Learning application security** · **Contributing to open source**
+**Build ARNZO products** · **Ship useful software** · **Improve engineering fundamentals** · **Learn cybersecurity** · **Contribute to open source**
 
 ---
 
@@ -72,8 +81,8 @@ These are submitted contributions. Check each pull request for its current revie
 
 ### Connect
 
-[GitHub](https://github.com/ashukumar-tech) · [Portfolio](https://ashu-kumar.pages.dev)
+[ARNZO](https://arnzo.com) · [GitHub](https://github.com/ashukumar-tech) · [Portfolio](https://ashu-kumar.pages.dev)
 
-*Learning continuously. Building deliberately.*
+*Building deliberately. Learning continuously.*
 
 </div>
