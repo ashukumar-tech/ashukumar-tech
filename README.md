@@ -36,6 +36,8 @@ I value practical implementation, clear documentation, security-conscious engine
 | **[ARNZO](https://arnzo.com)** | Parent technology brand for software products, SaaS platforms, and digital utilities. | Ongoing |
 | **Typing Hacker Lab** | Typing and code-practice platform with language-based challenges, WPM/accuracy feedback, boss fights, XP, badges, and weekly summaries. | In development · [Repository](https://github.com/ashukumar-tech/typing-hacker-lab) |
 | **[GamesInfo](https://gamesinfo.arnzo.com)** | Gaming information, news, and guides covering titles such as GTA VI, BGMI, Valorant, and Minecraft. | Published |
+| **[ARNZO Movies](https://movies.arnzo.com)** | US and UK movies, web-series, and OTT release/news updates. | Live |
+| **[ARNZO Cinema](https://cinema.arnzo.com)** | Indian cinema updates, movie news, and entertainment coverage. | Live |
 | **ARNZO PDF Toolkit** | Browser-based PDF utilities: merge, split, rotate, delete/extract pages, image-to-PDF, export pages, and compression. Files are processed locally in the browser. | Live · [Website](https://pdf.arnzo.com) · [Repository](https://github.com/ashukumar-tech/arnzo-pdf-toolkit) |
 | **JSON Formatter by ARNZO** | Browser-based JSON formatting, minification, validation, tree navigation, and file import/export. | Live · [Website](https://json-formatter.arnzo.com) · [Repository](https://github.com/ashukumar-tech/arnzo-json-formatter) |
 | **ARNXO Dine** | Multi-tenant QR menu and WhatsApp ordering platform for restaurants, with restaurant-owner and admin workflows. | Development · [Repository](https://github.com/ashukumar-tech/arnxo-dine) |
