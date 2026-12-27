@@ -1,82 +1,97 @@
 <div align="center">
 
-# Ashu Kumar
+# Hi, I'm Ashu Kumar 👋
 
-### Founder & Builder at ARNZO · Software Products · Digital Platforms
+### Founder & Builder at **ARNZO™** · Open-Source AI Tooling · Full-Stack Products
 
-Building **ARNZO** — a technology brand focused on useful software products, SaaS platforms, and digital solutions.
+*Building practical AI agent skills, developer automation tools, and digital products that ship.*
 
 **Build. Innovate. Scale.**
 
-[ARNZO](https://arnzo.com) · [GitHub](https://github.com/ashukumar-tech) · [Portfolio](https://ashu-kumar.pages.dev)
+[![ARNZO](https://img.shields.io/badge/ARNZO-arnzo.com-EF4444?style=for-the-badge)](https://arnzo.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge)](https://ashu-kumar.pages.dev)
+[![GitHub Followers](https://img.shields.io/github/followers/ashukumar-tech?style=for-the-badge&color=22C55E&label=Followers)](https://github.com/ashukumar-tech?tab=followers)
+[![MIT Open Source](https://img.shields.io/badge/Open%20Source-MIT-3B82F6?style=for-the-badge)](#featured-open-source-ai--dev-kits)
 
 </div>
 
 ---
 
-## About
+## 🚀 Featured Open-Source AI & Dev Kits
 
-I am building **ARNZO**, turning ideas into practical digital products and software experiences.
+Drop-in, agent-agnostic **Agent Skills (`SKILL.md`)** and developer tools built to work across **Claude Code, Gemini, Cursor, OpenAI Codex, and Antigravity**.
 
-My work and learning interests include:
+| Project | What It Does | Status |
+| :--- | :--- | :---: |
+| **[`antigravity-unlimited-kit`](https://github.com/ashukumar-tech/antigravity-unlimited-kit)** | 1-command BYOM router & Agent Skill kit unlocking 1,000+ free AI models with smart auto-failover & offline Ollama fallback (`v1.0.0`). | ![Release](https://img.shields.io/badge/v1.0.0-Live-22C55E) |
+| **[`universal-video-skill`](https://github.com/ashukumar-tech/universal-video-skill)** | Modular Remotion skill for studio-grade 9:16 Reels, Shorts & 16:9 demos — Paper-Cut kit, 10 visual archetypes, viral hooks & local TTS/SFX specs (`v2.0.0`). | ![Release](https://img.shields.io/badge/v2.0.0-Live-EF4444) |
+| **[`universal-seo-skill`](https://github.com/ashukumar-tech/universal-seo-skill)** | Agent-agnostic SEO, AEO & GEO audit suite — 21 sub-skills, 15 specialist agents, 46 Python scripts & copy-paste prompts (`v1.0.0`). | ![Release](https://img.shields.io/badge/v1.0.0-Live-3B82F6) |
+| **[`deep-thinking-open-source-skill`](https://github.com/ashukumar-tech/deep-thinking-open-source-skill)** | Structured reasoning & anti-hallucination skill for fast AI coding agents across open-source repos. | ![Open Source](https://img.shields.io/badge/MIT-Open-8B5CF6) |
+| **[`ITACHI`](https://github.com/ashukumar-tech/ITACHI)** | Open-source personal AI assistant for Windows 10/11 (voice or text) with BYOK or offline local models. | ![Open Source](https://img.shields.io/badge/Windows-Open-111827) |
+| **[`Dark-Web-AI`](https://github.com/ashukumar-tech/Dark-Web-AI)** | Fast, dark-themed local-first web UI for your own OpenAI-compatible endpoints (Ollama, vLLM, Colab, FastAPI). | ![Open Source](https://img.shields.io/badge/Web%20UI-Open-111827) |
 
-- 🚀 **Product development:** product planning, implementation, testing, and iteration.
-- 💻 **Software engineering:** web applications, dashboards, APIs, and developer utilities.
-- ☁️ **Cloud & backend:** Cloudflare, Firebase, Supabase, and deployment workflows.
-- 🤖 **AI & automation:** practical AI-powered tools and developer workflows.
-- 🔐 **Cybersecurity:** networking, Linux, Python, and application-security fundamentals.
-- 🎓 **Education:** pursuing a BCA and strengthening computer science fundamentals.
+---
 
-I value practical implementation, clear documentation, security-conscious engineering, and accurate descriptions of what is shipped, in progress, or experimental.
+## ⚡ About Me
 
-## ARNZO product ecosystem
+- 🛠️ **Building [ARNZO™](https://arnzo.com)** — technology products, SaaS platforms, AI tooling & creator automation.
+- 🤖 **AI & Automation:** designing portable `SKILL.md` ecosystems, Remotion video engines, and **Creator Saathi** (Instagram Auto-DM tool).
+- 💻 **Full-Stack Engineering:** web apps, dashboards, APIs, Cloudflare Workers/Pages, and browser-based utilities.
+- 🔐 **Cybersecurity Learner:** networking, Linux, Python, and application security fundamentals.
+- 🎓 **BCA Student:** strengthening core computer science foundations while shipping in public.
 
-| Project | What it does | Stage / link |
+---
+
+## 🧩 ARNZO™ Product Ecosystem
+
+| Product | Description | Link / Status |
 | :--- | :--- | :--- |
-| **[ARNZO](https://arnzo.com)** | Parent technology brand for software products, SaaS platforms, and digital utilities. | Ongoing |
-| **Typing Hacker Lab** | Typing and code-practice platform with language-based challenges, WPM/accuracy feedback, boss fights, XP, badges, and weekly summaries. | In development · [Repository](https://github.com/ashukumar-tech/typing-hacker-lab) |
-| **[GamesInfo](https://gamesinfo.arnzo.com)** | Gaming information, news, and guides covering titles such as GTA VI, BGMI, Valorant, and Minecraft. | Published |
-| **[ARNZO Movies](https://movies.arnzo.com)** | US and UK movies, web-series, and OTT release/news updates. | Live |
-| **[ARNZO Cinema](https://cinema.arnzo.com)** | Indian cinema updates, movie news, and entertainment coverage. | Live |
-| **ARNZO PDF Toolkit** | Browser-based PDF utilities: merge, split, rotate, delete/extract pages, image-to-PDF, export pages, and compression. Files are processed locally in the browser. | Live · [Website](https://pdf.arnzo.com) · [Repository](https://github.com/ashukumar-tech/arnzo-pdf-toolkit) |
-| **JSON Formatter by ARNZO** | Browser-based JSON formatting, minification, validation, tree navigation, and file import/export. | Live · [Website](https://json-formatter.arnzo.com) · [Repository](https://github.com/ashukumar-tech/arnzo-json-formatter) |
-| **ARNXO Dine** | Multi-tenant QR menu and WhatsApp ordering platform for restaurants, with restaurant-owner and admin workflows. | Development · [Repository](https://github.com/ashukumar-tech/arnxo-dine) |
-| **Arnxo Pocket** | Local-first personal finance app for income, expenses, budgets, bills, savings goals, reminders, and exports, with optional cloud sync. | Development · [Website](https://arnxo-pocket.pages.dev) · [Android repository](https://github.com/ashukumar-tech/arnxo-pocket) |
-| **ARNZO AutoPublisher** | YouTube publishing control room concept for managing Drive videos, channel selection, upload queues, and scheduling. | In progress · [Repository](https://github.com/ashukumar-tech/arnzo-autopublisher) |
+| **[ARNZO](https://arnzo.com)** | Parent technology brand — *Technology \| Products \| Solutions*. | Live |
+| **Creator Saathi** | Automated Instagram Auto-DM funnel tool built for developers & creators sharing resources via Reels. | Active · [Repo](https://github.com/ashukumar-tech/creator-sathi) |
+| **ARNZO PDF Toolkit** | Privacy-first browser PDF tools (merge, split, rotate, compress, image-to-PDF) processed 100% locally. | Live · [Site](https://pdf.arnzo.com) · [Repo](https://github.com/ashukumar-tech/arnzo-pdf-toolkit) |
+| **JSON Formatter by ARNZO** | Fast browser-based JSON formatter, validator, minifier, tree view & file import/export. | Live · [Site](https://json-formatter.arnzo.com) · [Repo](https://github.com/ashukumar-tech/arnzo-json-formatter) |
+| **[GamesInfo](https://gamesinfo.arnzo.com)** | Gaming news, updates, and guides (GTA VI, BGMI, Valorant, Minecraft & more). | Live |
+| **[ARNZO Movies](https://movies.arnzo.com)** | US/UK movies, web-series, and OTT release updates. | Live |
+| **[ARNZO Cinema](https://cinema.arnzo.com)** | Indian cinema news, updates, and entertainment coverage. | Live |
+| **Typing Hacker Lab** | Gamified typing & code-practice platform with WPM/accuracy, boss fights, XP & badges. | In Dev · [Repo](https://github.com/ashukumar-tech/typing-hacker-lab) |
+| **ARNZO AutoPublisher** | YouTube publishing control room for Drive videos, queues & scheduling. | In Progress · [Repo](https://github.com/ashukumar-tech/arnzo-autopublisher) |
 
-## Other software & platform projects
+---
 
-| Project | Description | Stage / link |
+## 🏗️ Other Software & Platform Projects
+
+| Project | Description | Link / Stage |
 | :--- | :--- | :--- |
-| **ARNXO Agent Bridge** | Local-first developer control plane connecting a dashboard/CLI with Codex execution, policy checks, test evidence, and bounded fix loops. | Experimental · [Repository](https://github.com/ashukumar-tech/arnxo-agent-bridge) |
-| **ARNXO RepairDesk** | Repair-shop workflow pilot for job cards, estimates, customer approvals, repair timelines, and payment tracking. | Pilot · [Repository](https://github.com/ashukumar-tech/arnxo-repairdesk) |
-| **ARNZO Real Estate** | Real-estate discovery and enquiry website with public property pages and lead capture. | Development · [Repository](https://github.com/ashukumar-tech/arnzo-estates) |
-| **DealNest NCR** | Delhi-NCR real-estate CRM and B2B SaaS platform. | Phase 0 audit pending · [Repository](https://github.com/ashukumar-tech/dealnest-ncr) |
-| **Keystone Estates** | Advisory-first real-estate platform for South Delhi and Delhi-NCR, with separated public listings, internal workflows, lead intake, and CRM operations. | Ongoing · [Repository](https://github.com/ashukumar-tech/keystone-estates) |
-| **Keystone Rentals** | Rental-property enquiry landing page for Madanpur Khadar, New Delhi. | Published · [Website](https://rentals.keystoneestatesgroup.com) |
-| **Keystone PG** | PG accommodation enquiry landing page for Sarita Vihar and Madanpur Khadar, New Delhi. | Published · [Website](https://pg.keystoneestatesgroup.com) |
-| **SGS Fee Portal** | Mobile-friendly school fee-management portal/PWA with role-based admin, employee, and parent workflows. | Built · [Repository](https://github.com/ashukumar-tech/sgs-fee-portal) |
+| **ARNZO Real Estate** | Real-estate discovery and enquiry platform with public listings & lead capture. | In Dev · [Repo](https://github.com/ashukumar-tech/arnzo-estates) |
+| **DealNest NCR** | Delhi-NCR real-estate CRM and B2B SaaS platform. | Planned · [Repo](https://github.com/ashukumar-tech/dealnest-ncr) |
+| **Keystone Estates** | Advisory real-estate platform for South Delhi & Delhi-NCR with CRM & lead intake. | Ongoing · [Repo](https://github.com/ashukumar-tech/keystone-estates) |
+| **Keystone Rentals / PG** | Local rental & PG accommodation enquiry pages (New Delhi). | [Rentals](https://rentals.keystoneestatesgroup.com) · [PG](https://pg.keystoneestatesgroup.com) |
+| **SGS Fee Portal** | Mobile-friendly school fee-management PWA with role-based admin, staff & parent flows. | Built · [Repo](https://github.com/ashukumar-tech/sgs-fee-portal) |
 
-## Technical toolkit
+---
 
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | JavaScript, TypeScript; learning C and Python |
-| **Frontend** | React, Next.js, Vite, HTML, CSS, Tailwind CSS |
-| **Backend & data** | Node.js, REST APIs, Firebase, Supabase, Cloudflare D1 |
-| **Cloud & delivery** | Cloudflare Pages / Workers, Git, GitHub Actions |
-| **Security learning** | Networking, Linux, cybersecurity fundamentals |
+## 🛠️ Tech Stack
 
-This reflects technologies I have used or am currently learning; it is not a claim of expert-level proficiency in every area.
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Remotion](https://img.shields.io/badge/Remotion-0B84F3?style=flat-square&logo=react&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-## Open source
+---
 
-I contribute documentation, fixes, and technical feedback to [REA — Reverse Engineer Anything](https://github.com/morluto/rea).
+## 🌍 Open-Source Contributions
 
-- [PR #5065 — Improve macOS process-capture test reliability](https://github.com/morluto/rea/pull/5065)
-- [PR #5067 — Improve Gemini CLI troubleshooting guidance](https://github.com/morluto/rea/pull/5067)
-
-These are submitted contributions. Refer to each pull request for its current review and merge status.
+Contributing docs, fixes, and technical feedback to [**REA — Reverse Engineer Anything**](https://github.com/morluto/rea):
+- [PR #5065](https://github.com/morluto/rea/pull/5065) — Improve macOS process-capture test reliability
+- [PR #5067](https://github.com/morluto/rea/pull/5067) — Improve Gemini CLI troubleshooting guidance
 
 ---
 
@@ -84,8 +99,8 @@ These are submitted contributions. Refer to each pull request for its current re
 
 ### Connect
 
-[ARNZO](https://arnzo.com) · [GitHub](https://github.com/ashukumar-tech) · [Portfolio](https://ashu-kumar.pages.dev)
+[**ARNZO**](https://arnzo.com) · [**GitHub**](https://github.com/ashukumar-tech) · [**Portfolio**](https://ashu-kumar.pages.dev)
 
-*Building deliberately. Learning continuously.*
+*Building deliberately. Shipping publicly. Learning continuously.*
 
 </div>
