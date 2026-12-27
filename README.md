@@ -9,7 +9,6 @@
 **Build. Innovate. Scale.**
 
 [![ARNZO](https://img.shields.io/badge/ARNZO-arnzo.com-EF4444?style=for-the-badge)](https://arnzo.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge)](https://ashu-kumar.pages.dev)
 [![GitHub Followers](https://img.shields.io/github/followers/ashukumar-tech?style=for-the-badge&color=22C55E&label=Followers)](https://github.com/ashukumar-tech?tab=followers)
 [![MIT Open Source](https://img.shields.io/badge/Open%20Source-MIT-3B82F6?style=for-the-badge)](#featured-open-source-ai--dev-kits)
 
@@ -99,7 +98,7 @@ Contributing docs, fixes, and technical feedback to [**REA — Reverse Engineer 
 
 ### Connect
 
-[**ARNZO**](https://arnzo.com) · [**GitHub**](https://github.com/ashukumar-tech) · [**Portfolio**](https://ashu-kumar.pages.dev)
+[**ARNZO**](https://arnzo.com) · [**GitHub**](https://github.com/ashukumar-tech)
 
 *Building deliberately. Shipping publicly. Learning continuously.*
 
